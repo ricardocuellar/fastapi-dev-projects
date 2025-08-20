@@ -1,0 +1,11 @@
+
+venv
+.env
+
+/__pychache__/
+/__pychache__/*
+
+*/__pychache__/
+*/__pychache__/*
+
+Primeros pasos/__pycache__/
